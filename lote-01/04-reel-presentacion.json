@@ -1,0 +1,136 @@
+{
+ "seed": 11,
+ "music": "deep",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "tag": "Hola",
+   "lines": [
+    "Somos",
+    "*screenbox*"
+   ],
+   "size": 190,
+   "sticker": "chispa",
+   "linebox": true,
+   "stickers": [
+    [
+     "👋",
+     230,
+     1350,
+     190,
+     0.7
+    ]
+   ]
+  },
+  {
+   "type": "hero",
+   "dur": 3.6,
+   "tag": "Lo que hay dentro",
+   "lines": [
+    "Formación",
+    "que engancha",
+    "*+ IA* que ayuda"
+   ],
+   "icons": [
+    "birrete",
+    "mando",
+    "chispa",
+    "chat",
+    "grafica"
+   ]
+  },
+  {
+   "type": "counter",
+   "dur": 2.8,
+   "tag": "Experiencia",
+   "value": 10,
+   "prefix": "+",
+   "suffix": " años",
+   "label": "creando e-learning para *empresas*",
+   "stickers": [
+    [
+     "🎓",
+     250,
+     1450,
+     130,
+     1.0
+    ],
+    [
+     "🌍",
+     540,
+     1480,
+     130,
+     1.15
+    ],
+    [
+     "🚀",
+     830,
+     1450,
+     130,
+     1.3
+    ]
+   ]
+  },
+  {
+   "type": "grid",
+   "dur": 4.8,
+   "tag": "Lo que hacemos",
+   "lines": [
+    "Todo esto,",
+    "*bajo un mismo techo*"
+   ],
+   "items": [
+    [
+     "🎓",
+     "Cursos"
+    ],
+    [
+     "🎮",
+     "Gamificación"
+    ],
+    [
+     "🌍",
+     "Multilingüe"
+    ],
+    [
+     "💻",
+     "xboard LMS"
+    ],
+    [
+     "🤖",
+     "Chatbots"
+    ],
+    [
+     "⚡",
+     "Automatización"
+    ]
+   ],
+   "highlight": 5
+  },
+  {
+   "type": "emoji",
+   "dur": 2.6,
+   "emoji": "🚀",
+   "lines": [
+    "¿Tu equipo",
+    "se viene?"
+   ],
+   "orbit": [
+    "✨",
+    "🎯",
+    "📈"
+   ],
+   "halo": [
+    255,
+    63,
+    164
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 3.6,
+   "cta": "Síguenos para formar mejor\ny *trabajar menos*"
+  }
+ ]
+}
