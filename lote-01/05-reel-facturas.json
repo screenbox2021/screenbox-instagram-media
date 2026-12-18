@@ -1,0 +1,80 @@
+{
+ "seed": 5,
+ "music": "pop",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "tag": "IA sin humo",
+   "lines": [
+    "50 facturas.",
+    "¿Quién las pasa",
+    "*más rápido*?"
+   ],
+   "linebox": true,
+   "stickers": [
+    [
+     "🧾",
+     860,
+     1330,
+     180,
+     0.5
+    ],
+    [
+     "⏱️",
+     220,
+     1380,
+     150,
+     0.8
+    ]
+   ]
+  },
+  {
+   "type": "chart",
+   "dur": 4.2,
+   "tag": "Tiempo",
+   "lines": [
+    "A mano vs",
+    "*con IA*"
+   ],
+   "bars": [
+    [
+     "A mano",
+     0.95,
+     "😩"
+    ],
+    [
+     "Con plantilla",
+     0.6,
+     "😐"
+    ],
+    [
+     "Con IA",
+     0.12,
+     "😎"
+    ]
+   ],
+   "highlight": 2,
+   "sub": "La IA lee, extrae y registra *sola*"
+  },
+  {
+   "type": "emoji",
+   "dur": 2.4,
+   "emoji": "🤯",
+   "lines": [
+    "Y tu equipo,",
+    "a lo importante"
+   ],
+   "orbit": [
+    "🧾",
+    "✅",
+    "⚡"
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 3.4,
+   "cta": "Comenta *FACTURAS*\ny te contamos cómo"
+  }
+ ]
+}
