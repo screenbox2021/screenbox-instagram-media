@@ -1,0 +1,17 @@
+Gerencia: ¿cuántas horas se os van cada semana en apuntar reservas, preparar facturas y publicar en redes?
+
+Este es el plano de una empresa automatizada, con cuatro casos reales que hemos hecho en screenbox:
+01 Reservas que entran, se confirman y quedan en la agenda solas.
+02 Facturas que se preparan con los datos que ya existen.
+03 Una app a medida que manda los avisos y lleva el seguimiento.
+04 Redes sociales: este mismo carrusel lo preparó un agente de IA, y nada se publica sin que lo revise una persona.
+
+Antes de automatizar, contesta a esto: ¿qué tarea se repite cada semana exactamente igual? Ahí está tu primer bloque.
+
+¿Quieres el plano de tu empresa? Te preparamos una propuesta a medida. Hablemos · enlace en la bio o en info@screenbox.es
+
+Guárdalo para la próxima reunión de dirección.
+
+Contenido creado con ayuda de IA.
+
+#automatizacion #pymes #gerencia #inteligenciaartificial #ia #procesos #transformaciondigital #screenbox
