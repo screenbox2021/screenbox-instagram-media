@@ -1,0 +1,445 @@
+{
+ "familia": true,
+ "blocks": [
+  {
+   "id": "core",
+   "x": 0.4,
+   "y": 0.4,
+   "w": 2.4,
+   "d": 2.4,
+   "h": 4.2
+  },
+  {
+   "id": "facturacion",
+   "x": 4.0,
+   "y": 0.2,
+   "w": 2.4,
+   "d": 2.2,
+   "h": 2.6
+  },
+  {
+   "id": "reservas",
+   "x": 0.2,
+   "y": 4.0,
+   "w": 2.2,
+   "d": 2.4,
+   "h": 2.2
+  },
+  {
+   "id": "f1",
+   "x": 3.6,
+   "y": 3.6,
+   "w": 1.6,
+   "d": 1.6,
+   "h": 0.8
+  },
+  {
+   "id": "app",
+   "x": 2.4,
+   "y": 6.2,
+   "w": 2.2,
+   "d": 1.8,
+   "h": 1.5
+  },
+  {
+   "id": "redes",
+   "x": 6.2,
+   "y": 2.4,
+   "w": 1.8,
+   "d": 2.2,
+   "h": 1.9
+  },
+  {
+   "id": "f2",
+   "x": 5.6,
+   "y": 5.6,
+   "w": 1.6,
+   "d": 1.6,
+   "h": 0.6
+  }
+ ],
+ "slides": [
+  {
+   "kind": "map",
+   "tag": "Para gerencia · 4 casos reales",
+   "lines": [
+    "Plano de una",
+    "*empresa automatizada*"
+   ],
+   "size": 58,
+   "page": "01 / 07",
+   "iso": [
+    540,
+    580,
+    50
+   ],
+   "frame_r": 330,
+   "lit": [
+    "core"
+   ],
+   "tags": [
+    {
+     "block": "core",
+     "text": "Automatización",
+     "at": 0.62
+    }
+   ],
+   "notes": [
+    {
+     "block": "reservas",
+     "elbow": [
+      180,
+      470
+     ],
+     "text": [
+      72,
+      330,
+      290
+     ],
+     "num": "01",
+     "title": "Reservas",
+     "body": "Entran, se confirman y quedan en la agenda."
+    },
+    {
+     "block": "facturacion",
+     "elbow": [
+      900,
+      470
+     ],
+     "text": [
+      1008,
+      330,
+      290
+     ],
+     "anchor": "r",
+     "num": "02",
+     "title": "Facturación",
+     "body": "Los datos llegan a la factura sin teclearlos dos veces."
+    },
+    {
+     "block": "core",
+     "elbow": [
+      540,
+      420
+     ],
+     "photo": "esfera-flujo-iconos",
+     "circle": [
+      540,
+      330,
+      56
+     ],
+     "fy": 0.55,
+     "zoom": 1.35
+    },
+    {
+     "block": "app",
+     "from": "base",
+     "elbow": [
+      350,
+      1110
+     ],
+     "text": [
+      72,
+      1110,
+      290
+     ],
+     "num": "03",
+     "title": "App a medida",
+     "body": "Avisos y seguimiento que antes iban a mano."
+    },
+    {
+     "block": "redes",
+     "from": "base",
+     "elbow": [
+      700,
+      1110
+     ],
+     "photo": "mano-chat-voz-nodos",
+     "circle": [
+      560,
+      1170,
+      60
+     ],
+     "fy": 0.5,
+     "zoom": 1.4,
+     "text": [
+      1008,
+      1110,
+      276
+     ],
+     "anchor": "r",
+     "num": "04",
+     "title": "Redes sociales",
+     "body": "Un agente de IA prepara y programa."
+    }
+   ]
+  },
+  {
+   "tag": "Caso real 01 · Reservas",
+   "lines": [
+    "Reservas que se",
+    "*apuntan solas*"
+   ],
+   "page": "02 / 07",
+   "focus": "reservas",
+   "lit": [
+    "reservas"
+   ],
+   "focus_tag": "Reservas",
+   "lens": [
+    610,
+    575,
+    255
+   ],
+   "zoom": 44,
+   "photo": {
+    "name": "claro-cubo-ia-calendario",
+    "circle": [
+     170,
+     455,
+     82
+    ],
+    "elbow_x": 170,
+    "fy": 0.45,
+    "zoom": 1.3,
+    "label": "Agenda\nal día"
+   },
+   "rows": [
+    {
+     "label": "Antes",
+     "text": "Alguien leía cada petición, miraba si había hueco y la copiaba a mano en la agenda."
+    },
+    {
+     "label": "Ahora",
+     "accent": true,
+     "text": "La reserva entra, se confirma al cliente y queda en el calendario sin que nadie la toque."
+    },
+    {
+     "label": "Tu equipo",
+     "text": "Atiende a las personas y los casos especiales."
+    }
+   ]
+  },
+  {
+   "tag": "Caso real 02 · Facturación",
+   "lines": [
+    "Facturas sin",
+    "*teclear dos veces*"
+   ],
+   "page": "03 / 07",
+   "focus": "facturacion",
+   "lit": [
+    "facturacion"
+   ],
+   "focus_tag": "Facturación",
+   "lens": [
+    470,
+    575,
+    255
+   ],
+   "zoom": 44,
+   "photo": {
+    "name": "escaner-papeles-digital",
+    "circle": [
+     910,
+     455,
+     82
+    ],
+    "elbow_x": 910,
+    "fy": 0.5,
+    "zoom": 1.4,
+    "label": "Del papel\nal dato"
+   },
+   "rows": [
+    {
+     "label": "Antes",
+     "text": "Los mismos datos se copiaban del pedido a la hoja de cálculo y de ahí a la factura."
+    },
+    {
+     "label": "Ahora",
+     "accent": true,
+     "text": "La factura se prepara con los datos que ya existen y se guarda en su sitio."
+    },
+    {
+     "label": "Tu equipo",
+     "text": "Revisa y aprueba. El cierre de mes deja de ser una carrera."
+    }
+   ]
+  },
+  {
+   "tag": "Caso real 03 · App a medida",
+   "lines": [
+    "Una app a medida",
+    "*que lleva el seguimiento*"
+   ],
+   "page": "04 / 07",
+   "focus": "app",
+   "lit": [
+    "app"
+   ],
+   "focus_tag": "App a medida",
+   "tag_at": 0.5,
+   "lens": [
+    610,
+    575,
+    255
+   ],
+   "zoom": 44,
+   "photo": {
+    "name": "mano-reloj-tareas-check",
+    "circle": [
+     170,
+     455,
+     82
+    ],
+    "elbow_x": 170,
+    "fy": 0.5,
+    "zoom": 1.4,
+    "label": "Cada paso\na tiempo"
+   },
+   "rows": [
+    {
+     "label": "Antes",
+     "text": "Recordar, avisar y comprobar a mano qué estaba hecho y qué faltaba."
+    },
+    {
+     "label": "Ahora",
+     "accent": true,
+     "text": "Una app hecha para ese cliente manda los avisos y lleva el seguimiento sola."
+    },
+    {
+     "label": "Tu equipo",
+     "text": "Se centra en el trabajo, no en perseguir el siguiente paso."
+    }
+   ]
+  },
+  {
+   "tag": "Caso real 04 · Redes sociales",
+   "lines": [
+    "Este carrusel lo preparó",
+    "*un agente de IA*"
+   ],
+   "size": 54,
+   "page": "05 / 07",
+   "focus": "redes",
+   "lit": [
+    "redes"
+   ],
+   "focus_tag": "Redes sociales",
+   "lens": [
+    470,
+    575,
+    255
+   ],
+   "zoom": 44,
+   "photo": {
+    "name": "manos-tablet-iconos-play",
+    "circle": [
+     910,
+     455,
+     82
+    ],
+    "elbow_x": 910,
+    "fy": 0.5,
+    "zoom": 1.4,
+    "label": "Lote\nsemanal"
+   },
+   "rows": [
+    {
+     "label": "Antes",
+     "text": "Pensar, diseñar, escribir y publicar cada pieza, semana tras semana."
+    },
+    {
+     "label": "Ahora",
+     "accent": true,
+     "text": "Un agente de IA prepara el lote de la semana, lo programa y mide qué funciona."
+    },
+    {
+     "label": "Tu equipo",
+     "text": "Revisa cada pieza. Nada se publica sin su sí."
+    }
+   ]
+  },
+  {
+   "tag": "Antes de automatizar",
+   "lines": [
+    "¿Cuál sería",
+    "*tu primer bloque?*"
+   ],
+   "page": "06 / 07",
+   "ghosts": [
+    "f1"
+   ],
+   "lit": [],
+   "focus": "f1",
+   "focus_tag": "Tu primer bloque",
+   "tag_at": -1.6,
+   "lens": [
+    610,
+    575,
+    255
+   ],
+   "zoom": 48,
+   "photo": {
+    "name": "equipo-maqueta-blanca",
+    "circle": [
+     170,
+     455,
+     82
+    ],
+    "elbow_x": 170,
+    "fy": 0.5,
+    "zoom": 1.3,
+    "label": "Se diseña\ncon tu equipo"
+   },
+   "rows_y": 960,
+   "rows": [
+    {
+     "label": "Pregunta 01",
+     "accent": true,
+     "text": "¿Qué tarea se repite cada semana exactamente igual?"
+    },
+    {
+     "label": "Pregunta 02",
+     "accent": true,
+     "text": "¿Qué dato se copia de un programa a otro?"
+    },
+    {
+     "label": "Pregunta 03",
+     "accent": true,
+     "text": "¿Qué se queda sin hacer cuando alguien falta?"
+    }
+   ],
+   "note": "Con una respuesta ya tienes por dónde empezar."
+  },
+  {
+   "kind": "end",
+   "tag": "Hablemos",
+   "lines": [
+    "Dibujamos el plano",
+    "*de tu empresa*"
+   ],
+   "page": "07 / 07",
+   "lit": [
+    "core",
+    "facturacion",
+    "reservas",
+    "app",
+    "redes"
+   ],
+   "lens": [
+    540,
+    580,
+    270
+   ],
+   "zoom": 44,
+   "body_y": 925,
+   "body": "Vemos tus procesos contigo y te preparamos una propuesta a medida: qué automatizar primero y cómo.",
+   "cta": "Hablemos · enlace en la bio",
+   "contact": [
+    "info@screenbox.es",
+    "www.screenbox.es"
+   ]
+  }
+ ]
+}

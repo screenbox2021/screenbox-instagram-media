@@ -1,0 +1,392 @@
+{
+ "familia": true,
+ "total": 7,
+ "slides": [
+  {
+   "photo": "portatil-cerebro-neon",
+   "fx": 0.6,
+   "fy": 0.5,
+   "zoom": 1.2,
+   "tag": "Propósitos 2027",
+   "lines": [
+    "Propósitos 2027",
+    "para la *formación*"
+   ],
+   "size": 64,
+   "left_tag": "2026",
+   "right_tag": "2027",
+   "labels": [
+    {
+     "dot": [
+      430,
+      810
+     ],
+     "x": 248,
+     "text": [
+      "Formato",
+      "cursos",
+      "cortos"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      680,
+      690
+     ],
+     "x": 872,
+     "text": [
+      "Datos",
+      "qué",
+      "funciona"
+     ],
+     "side": "right"
+    },
+    {
+     "dot": [
+      700,
+      870
+     ],
+     "x": 872,
+     "text": [
+      "Equipo",
+      "todos",
+      "con IA"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Cinco propósitos para empezar el año.",
+    "Guárdalo para enero."
+   ],
+   "cy": 750,
+   "r": 265,
+   "body_y": 1165,
+   "page": 1
+  },
+  {
+   "photo": "manos-tablet-iconos-play",
+   "fx": 0.55,
+   "fy": 0.6,
+   "zoom": 1.15,
+   "tag": "Propósito 01 · Formato",
+   "num": "01",
+   "lines": [
+    "Cursos que",
+    "*enganchan*"
+   ],
+   "left_tag": "antes · horas de vídeo",
+   "right_tag": "en 2027",
+   "labels": [
+    {
+     "dot": [
+      430,
+      810
+     ],
+     "x": 248,
+     "text": [
+      "Duración",
+      "píldoras",
+      "cortas"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      680,
+      690
+     ],
+     "x": 872,
+     "text": [
+      "Ritmo",
+      "con retos"
+     ],
+     "side": "right"
+    },
+    {
+     "dot": [
+      700,
+      870
+     ],
+     "x": 872,
+     "text": [
+      "Dónde",
+      "desde",
+      "el móvil"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Menos horas de vídeo y más píldoras",
+    "cortas, con retos, para hacer desde el móvil."
+   ],
+   "cy": 750,
+   "r": 265,
+   "body_y": 1165,
+   "size": 64,
+   "page": 2
+  },
+  {
+   "photo": "oficina-grafica-informes",
+   "fx": 0.5,
+   "fy": 0.72,
+   "zoom": 1.12,
+   "tag": "Propósito 02 · Datos",
+   "num": "02",
+   "lines": [
+    "Medir lo que",
+    "*funciona*"
+   ],
+   "left_tag": "antes · a ojo",
+   "right_tag": "en 2027",
+   "labels": [
+    {
+     "dot": [
+      430,
+      810
+     ],
+     "x": 248,
+     "text": [
+      "Dato",
+      "qué se",
+      "aprende"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      680,
+      690
+     ],
+     "x": 872,
+     "text": [
+      "Alerta",
+      "quién se",
+      "atasca"
+     ],
+     "side": "right"
+    },
+    {
+     "dot": [
+      700,
+      870
+     ],
+     "x": 872,
+     "text": [
+      "Decisión",
+      "qué",
+      "mejorar"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Datos de cada curso para saber",
+    "qué se aprende y qué no."
+   ],
+   "cy": 750,
+   "r": 265,
+   "body_y": 1165,
+   "size": 64,
+   "page": 3
+  },
+  {
+   "photo": "claro-mujer-robot-birrete-mano",
+   "fx": 0.75,
+   "fy": 0.6,
+   "zoom": 1.15,
+   "tag": "Propósito 03 · IA",
+   "num": "03",
+   "lines": [
+    "Formar en IA",
+    "*a todo el equipo*"
+   ],
+   "left_tag": "antes · solo técnicos",
+   "right_tag": "en 2027 · todos",
+   "labels": [
+    {
+     "dot": [
+      430,
+      810
+     ],
+     "x": 248,
+     "text": [
+      "Atención",
+      "responder",
+      "mejor"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      680,
+      690
+     ],
+     "x": 872,
+     "text": [
+      "Ventas",
+      "preparar",
+      "propuestas"
+     ],
+     "side": "right"
+    },
+    {
+     "dot": [
+      700,
+      870
+     ],
+     "x": 872,
+     "text": [
+      "Gestión",
+      "ordenar",
+      "el día"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "No solo a los técnicos: también a quien",
+    "atiende, vende y organiza."
+   ],
+   "cy": 750,
+   "r": 265,
+   "body_y": 1165,
+   "size": 64,
+   "page": 4
+  },
+  {
+   "photo": "mujer-movil-globo",
+   "fx": 0.6,
+   "fy": 0.72,
+   "zoom": 1.15,
+   "tag": "Propósito 04 · Idiomas",
+   "num": "04",
+   "lines": [
+    "Formación en",
+    "*varios idiomas*"
+   ],
+   "left_tag": "antes · un idioma",
+   "right_tag": "en 2027",
+   "labels": [
+    {
+     "dot": [
+      430,
+      810
+     ],
+     "x": 248,
+     "text": [
+      "Curso",
+      "uno solo"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      680,
+      690
+     ],
+     "x": 872,
+     "text": [
+      "Versiones",
+      "varios",
+      "idiomas"
+     ],
+     "side": "right"
+    },
+    {
+     "dot": [
+      700,
+      870
+     ],
+     "x": 872,
+     "text": [
+      "Alcance",
+      "equipos",
+      "de fuera"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Para equipos repartidos en varios países",
+    "y para clientes de fuera."
+   ],
+   "cy": 750,
+   "r": 265,
+   "body_y": 1165,
+   "size": 64,
+   "page": 5
+  },
+  {
+   "photo": "mano-flujo-check-grafica",
+   "fx": 0.55,
+   "fy": 0.86,
+   "zoom": 1.15,
+   "tag": "Propósito 05 · Gestión",
+   "num": "05",
+   "lines": [
+    "Automatizar lo",
+    "*administrativo*"
+   ],
+   "left_tag": "antes · de memoria",
+   "right_tag": "en 2027",
+   "labels": [
+    {
+     "dot": [
+      430,
+      810
+     ],
+     "x": 248,
+     "text": [
+      "Matricular",
+      "sin",
+      "papeleo"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      680,
+      690
+     ],
+     "x": 872,
+     "text": [
+      "Recordar",
+      "avisos",
+      "solos"
+     ],
+     "side": "right"
+    },
+    {
+     "dot": [
+      700,
+      870
+     ],
+     "x": 872,
+     "text": [
+      "Certificar",
+      "al",
+      "terminar"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Que matricular, recordar y certificar no",
+    "dependa de que alguien se acuerde."
+   ],
+   "cy": 750,
+   "r": 265,
+   "body_y": 1165,
+   "size": 64,
+   "page": 6
+  },
+  {
+   "type": "end",
+   "cta": "¿Cuál es el vuestro\npara 2027?",
+   "page": 7
+  }
+ ]
+}

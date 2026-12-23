@@ -1,0 +1,370 @@
+{
+ "familia": true,
+ "total": 8,
+ "slides": [
+  {
+   "index": 2,
+   "device": "laptop",
+   "screen": "marca/cursos/comercio-internacional/anim-alcance/s0-00.jpg",
+   "crop": [
+    190,
+    120,
+    2690,
+    1800
+   ],
+   "tag": "Explorar",
+   "num": "01",
+   "lines": [
+    "Se aprende",
+    "*tocando*"
+   ],
+   "body": [
+    "Cada concepto se explora en pantalla,",
+    "no se lee en un párrafo."
+   ],
+   "body_y": 1172,
+   "dev_size": 920,
+   "dev_cy": 850,
+   "zoom": 1.06,
+   "dim": "",
+   "note_size": 42,
+   "notes": [
+    {
+     "text": "el alcance crece",
+     "at": [
+      1136,
+      1112
+     ],
+     "side": "b",
+     "tx": 430,
+     "ty": 1290
+    },
+    {
+     "text": "de local a global",
+     "at": [
+      1560,
+      900
+     ],
+     "side": "b",
+     "tx": 830,
+     "ty": 1290
+    }
+   ],
+   "accent": {
+    "at": [
+     2065,
+     902
+    ],
+    "size": [
+     1130,
+     84
+    ],
+    "t0": 2.4
+   },
+   "lime_note": 1,
+   "screen_anim": [
+    {
+     "t": 2.5,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-01.jpg"
+    },
+    {
+     "t": 2.565,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-02.jpg"
+    },
+    {
+     "t": 2.63,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-03.jpg"
+    },
+    {
+     "t": 2.695,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-04.jpg"
+    },
+    {
+     "t": 2.76,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-05.jpg"
+    },
+    {
+     "t": 2.825,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-06.jpg"
+    },
+    {
+     "t": 2.89,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-07.jpg"
+    },
+    {
+     "t": 2.955,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-08.jpg"
+    },
+    {
+     "t": 3.02,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s1-99.jpg"
+    },
+    {
+     "t": 3.3,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-01.jpg"
+    },
+    {
+     "t": 3.365,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-02.jpg"
+    },
+    {
+     "t": 3.43,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-03.jpg"
+    },
+    {
+     "t": 3.495,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-04.jpg"
+    },
+    {
+     "t": 3.56,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-05.jpg"
+    },
+    {
+     "t": 3.625,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-06.jpg"
+    },
+    {
+     "t": 3.69,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-07.jpg"
+    },
+    {
+     "t": 3.755,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-08.jpg"
+    },
+    {
+     "t": 3.82,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s2-99.jpg"
+    },
+    {
+     "t": 4.1,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-01.jpg"
+    },
+    {
+     "t": 4.165,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-02.jpg"
+    },
+    {
+     "t": 4.23,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-03.jpg"
+    },
+    {
+     "t": 4.295,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-04.jpg"
+    },
+    {
+     "t": 4.36,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-05.jpg"
+    },
+    {
+     "t": 4.425,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-06.jpg"
+    },
+    {
+     "t": 4.49,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-07.jpg"
+    },
+    {
+     "t": 4.555,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-08.jpg"
+    },
+    {
+     "t": 4.62,
+     "screen": "marca/cursos/comercio-internacional/anim-alcance/s3-99.jpg"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "device": "laptop",
+   "screen": "marca/cursos/comercio-internacional/03-laboratorio-dafo.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "tag": "Practicar",
+   "num": "02",
+   "lines": [
+    "Casos de",
+    "*empresas reales*"
+   ],
+   "body": [
+    "El alumno monta el análisis él mismo",
+    "y ve sus fallos al momento."
+   ],
+   "body_y": 1172,
+   "dev_size": 920,
+   "dev_cy": 850,
+   "zoom": 1.06,
+   "dim": "",
+   "note_size": 42,
+   "notes": [
+    {
+     "text": "12 tarjetas para colocar",
+     "at": [
+      985,
+      642
+     ],
+     "side": "b",
+     "tx": 420,
+     "ty": 1290
+    },
+    {
+     "text": "un DAFO real",
+     "at": [
+      1250,
+      345
+     ],
+     "side": "b",
+     "tx": 860,
+     "ty": 1290
+    }
+   ],
+   "accent": {
+    "at": [
+     985,
+     642
+    ],
+    "r": 60
+   },
+   "lime_note": 0
+  },
+  {
+   "index": 4,
+   "device": "laptop",
+   "screen": "marca/cursos/comercio-internacional/04-sala-de-decisiones.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "tag": "Decidir",
+   "num": "03",
+   "lines": [
+    "¿Tú *qué harías*?",
+    ""
+   ],
+   "body": [
+    "Salas de decisiones: el temario",
+    "convertido en situaciones de trabajo."
+   ],
+   "body_y": 1172,
+   "dev_size": 920,
+   "dev_cy": 850,
+   "zoom": 1.06,
+   "dim": "",
+   "note_size": 42,
+   "notes": [
+    {
+     "text": "el alumno decide",
+     "at": [
+      1850,
+      806
+     ],
+     "side": "b",
+     "tx": 700,
+     "ty": 1290
+    },
+    {
+     "text": "tres salidas",
+     "at": [
+      2120,
+      1090
+     ],
+     "side": "b",
+     "tx": 1000,
+     "ty": 1290
+    }
+   ],
+   "accent": {
+    "at": [
+     1850,
+     840
+    ],
+    "r": 60
+   },
+   "lime_note": 0
+  },
+  {
+   "index": 5,
+   "device": "laptop",
+   "screen": "marca/cursos/comercio-internacional/05-red-propia-ajena-mixta.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "tag": "Comparar",
+   "num": "04",
+   "lines": [
+    "Lo complejo,",
+    "*de un vistazo*"
+   ],
+   "body": [
+    "Y después, un reto: asignar la red",
+    "que mejor encaja a cada empresa."
+   ],
+   "body_y": 1172,
+   "dev_size": 920,
+   "dev_cy": 850,
+   "zoom": 1.06,
+   "dim": "",
+   "note_size": 42,
+   "notes": [
+    {
+     "text": "3 tipos de red",
+     "at": [
+      1000,
+      1000
+     ],
+     "side": "b",
+     "tx": 420,
+     "ty": 1290
+    },
+    {
+     "text": "pros y contras",
+     "at": [
+      1900,
+      1450
+     ],
+     "side": "b",
+     "tx": 900,
+     "ty": 1290
+    }
+   ],
+   "lime_note": 0,
+   "accents": [
+    {
+     "at": [
+      951,
+      1043
+     ],
+     "r": 60,
+     "t0": 2.7,
+     "dur": 0.6
+    },
+    {
+     "at": [
+      1581,
+      1043
+     ],
+     "r": 60,
+     "t0": 3.4,
+     "dur": 0.6
+    },
+    {
+     "at": [
+      2224,
+      1043
+     ],
+     "r": 60,
+     "t0": 4.1,
+     "dur": 0.6
+    }
+   ]
+  }
+ ]
+}

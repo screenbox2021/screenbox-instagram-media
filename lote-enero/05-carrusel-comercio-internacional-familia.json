@@ -1,0 +1,252 @@
+{
+ "familia": true,
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Para academias y escuelas de negocio",
+   "lines": [
+    "Del temario en PDF",
+    "a un curso que",
+    "*engancha*"
+   ],
+   "shot": "comercio-internacional/01-portada.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "phone": "comercio-internacional/movil-01-portada.jpg",
+   "body": [
+    "Así es por dentro un minicurso de Comercio",
+    "internacional que hemos desarrollado. Desliza →"
+   ]
+  },
+  {
+   "type": "screen",
+   "num": "01",
+   "tag": "Explorar",
+   "lines": [
+    "Se aprende",
+    "*tocando*"
+   ],
+   "shot": "comercio-internacional/02-del-barrio-al-mundo.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      1500,
+      880
+     ],
+     "text": [
+      "Un selector",
+      "de local a global"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      1132,
+      1112
+     ],
+     "text": [
+      "El alcance crece",
+      "mientras lo mueves"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Cada concepto se explora en pantalla,",
+    "no se lee en un párrafo."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "num": "02",
+   "tag": "Practicar",
+   "lines": [
+    "Casos de",
+    "*empresas reales*"
+   ],
+   "shot": "comercio-internacional/03-laboratorio-dafo.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      800,
+      652
+     ],
+     "text": [
+      "Un caso conocido",
+      "el DAFO de una marca real"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      800,
+      1020
+     ],
+     "text": [
+      "12 tarjetas",
+      "que el alumno coloca"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "El alumno monta el análisis él mismo",
+    "y ve sus fallos al momento."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "num": "03",
+   "tag": "Decidir",
+   "lines": [
+    "¿Tú *qué harías*?",
+    ""
+   ],
+   "shot": "comercio-internacional/04-sala-de-decisiones.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      1640,
+      812
+     ],
+     "text": [
+      "El planteamiento",
+      "y el rol del alumno"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      2560,
+      780
+     ],
+     "text": [
+      "Tres salidas",
+      "y el desenlace de cada una"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Salas de decisiones: el temario",
+    "convertido en situaciones de trabajo."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "num": "04",
+   "tag": "Comparar",
+   "lines": [
+    "Lo complejo,",
+    "*de un vistazo*"
+   ],
+   "shot": "comercio-internacional/05-red-propia-ajena-mixta.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      800,
+      780
+     ],
+     "text": [
+      "Tres opciones",
+      "red propia, ajena o mixta"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      800,
+      1330
+     ],
+     "text": [
+      "Pros y contras",
+      "en barras comparables"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Y después, un reto: asignar la red",
+    "que mejor encaja a cada empresa."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "phones",
+   "num": "05",
+   "tag": "Donde estén",
+   "lines": [
+    "También",
+    "*en el móvil*"
+   ],
+   "phones": [
+    "comercio-internacional/movil-01-portada.jpg",
+    "comercio-internacional/movil-02-dafo.jpg",
+    "comercio-internacional/movil-03-red.jpg"
+   ],
+   "body": [
+    "Tus alumnos lo hacen en el metro,",
+    "entre clase y clase o desde casa."
+   ]
+  },
+  {
+   "type": "spec",
+   "tag": "Servicio para centros de formación",
+   "lines": [
+    "Tu temario,",
+    "*a medida*"
+   ],
+   "items": [
+    "*70 minutos* en 2 módulos",
+    "*14 actividades*: retos, casos y tests",
+    "Puntos y resultados visibles",
+    "Reto final contrarreloj",
+    "Ordenador y móvil",
+    "Con *tu temario* y tu imagen"
+   ],
+   "body": [
+    "Lo diseñamos y producimos para tu centro,",
+    "desde el guion hasta la plataforma."
+   ]
+  },
+  {
+   "type": "end",
+   "cta": "¿Quieres que tus cursos enganchen así?\nTe preparamos una propuesta a medida."
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "familia": true,
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "Para RR. HH. y dirección",
+   "lines": [
+    "Tu equipo ya usa IA.",
+    "¿Sabe lo que *está*",
+    "*permitido*?"
+   ],
+   "shot": "ia-con-reglas/carrusel/escritorio-portada.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "phone": "ia-con-reglas/carrusel/movil-portada.jpg",
+   "body": [
+    "Así es por dentro «IA con reglas», un curso",
+    "que desarrollamos para empresas. Desliza →"
+   ]
+  },
+  {
+   "type": "screen",
+   "num": "01",
+   "tag": "Paso 1 · Entender",
+   "lines": [
+    "Primero, *cómo*",
+    "*funciona*"
+   ],
+   "shot": "ia-con-reglas/carrusel/escritorio-como-responde.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      875,
+      760
+     ],
+     "text": [
+      "4 pasos",
+      "que se tocan uno a uno"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      880,
+      1240
+     ],
+     "text": [
+      "La ley, en claro",
+      "definición del Reglamento"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Sin lenguaje jurídico: lo justo para saber",
+    "cuándo fiarte del resultado."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "num": "02",
+   "tag": "Paso 2 · Decidir",
+   "lines": [
+    "Casos de *su*",
+    "*día a día*"
+   ],
+   "shot": "ia-con-reglas/carrusel/escritorio-caso-ana.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      1237,
+      640
+     ],
+     "text": [
+      "Una situación real",
+      "un informe para un cliente"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      881,
+      1397
+     ],
+     "text": [
+      "Decide",
+      "y recibe respuesta al momento"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Cada persona practica con lo que le pasa",
+    "en su puesto, no con teoría."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "num": "03",
+   "tag": "Paso 3 · Ver",
+   "lines": [
+    "Lo difícil,",
+    "*en visual*"
+   ],
+   "shot": "ia-con-reglas/carrusel/escritorio-piramide.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      897,
+      670
+     ],
+     "text": [
+      "4 niveles de riesgo",
+      "toca cada capa"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      1787,
+      610
+     ],
+     "text": [
+      "Qué significa",
+      "con ejemplos"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "El Reglamento europeo de IA, resumido",
+    "en una pirámide que se entiende a la primera."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "num": "04",
+   "tag": "Paso 4 · Aplicar",
+   "lines": [
+    "Aplicado a",
+    "*cada departamento*"
+   ],
+   "shot": "ia-con-reglas/carrusel/escritorio-departamentos.jpg",
+   "crop": [
+    190,
+    120,
+    2600,
+    1800
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      881,
+      670
+     ],
+     "text": [
+      "5 departamentos",
+      "RR. HH., marketing, finanzas…"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      1918,
+      670
+     ],
+     "text": [
+      "Qué exige la ley",
+      "en cada uno"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Cada equipo ve qué usos de IA tiene",
+    "y qué tiene que hacer con ellos."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "phones",
+   "num": "05",
+   "tag": "Donde estén",
+   "lines": [
+    "También",
+    "*en el móvil*"
+   ],
+   "phones": [
+    "ia-con-reglas/carrusel/movil-portada.jpg",
+    "ia-con-reglas/carrusel/movil-caso-ana.jpg",
+    "ia-con-reglas/carrusel/movil-piramide.jpg"
+   ],
+   "body": [
+    "Para quien no tiene ordenador en su puesto:",
+    "tiendas, hoteles, almacenes."
+   ]
+  },
+  {
+   "type": "spec",
+   "tag": "Servicio para empresas",
+   "lines": [
+    "Un proyecto",
+    "*a medida*"
+   ],
+   "items": [
+    "*90 minutos* en 9 módulos",
+    "Narración, subtítulos, *español e inglés*",
+    "Ordenador y móvil",
+    "*SCORM 1.2*: se instala en tu plataforma",
+    "Con *tus casos*, tu sector y tu imagen",
+    "Certificado al terminar"
+   ],
+   "body": [
+    "Lo diseñamos y producimos para tu empresa,",
+    "desde el guion hasta la plataforma."
+   ]
+  },
+  {
+   "type": "end",
+   "cta": "¿Tienes que formar a tu equipo en IA?\nTe preparamos una propuesta a medida."
+  }
+ ]
+}

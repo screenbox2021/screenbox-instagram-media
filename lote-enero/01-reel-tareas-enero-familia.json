@@ -1,0 +1,209 @@
+{
+ "familia": true,
+ "music": "chill",
+ "seed": 11,
+ "scenes": [
+  {
+   "type": "plano",
+   "dur": 3.2,
+   "photo": "claro-hombre-panel-alertas",
+   "fx": 0.5,
+   "fy": 0.4,
+   "zoom": 1.1,
+   "tag": "Para gerencia de pymes de servicios",
+   "lines": [
+    "Enero: lo que",
+    "*más se repite*",
+    "en tu empresa"
+   ],
+   "size": 70,
+   "cy": 820,
+   "r": 280,
+   "left_tag": "antes · a mano",
+   "right_tag": "con IA",
+   "body": [
+    "3 tareas que se pueden automatizar."
+   ],
+   "body_y": 1240
+  },
+  {
+   "type": "plano",
+   "dur": 4.2,
+   "num": "01",
+   "photo": "mano-documentos-flotantes",
+   "fx": 0.75,
+   "fy": 0.5,
+   "zoom": 1.0,
+   "tag": "Administración",
+   "lines": [
+    "Las *facturas*",
+    "de proveedores"
+   ],
+   "cy": 790,
+   "r": 260,
+   "left_tag": "antes · a mano",
+   "right_tag": "con IA",
+   "labels": [
+    {
+     "dot": [
+      430,
+      850
+     ],
+     "x": 235,
+     "text": [
+      "Entra",
+      "el PDF",
+      "por correo"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      690,
+      730
+     ],
+     "x": 895,
+     "text": [
+      "Sale",
+      "apuntada",
+      "y revisada"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "La IA lee cada factura y la pasa a tu programa",
+    "de contabilidad. Tú solo das el visto bueno."
+   ],
+   "body_y": 1190
+  },
+  {
+   "type": "plano",
+   "dur": 4.2,
+   "num": "02",
+   "photo": "mensajes-ia-checks",
+   "fx": 0.5,
+   "fy": 0.5,
+   "zoom": 1.1,
+   "tag": "Atención al cliente",
+   "lines": [
+    "Las *mismas*",
+    "*preguntas* de siempre"
+   ],
+   "cy": 790,
+   "r": 260,
+   "left_tag": "antes · a mano",
+   "right_tag": "con IA",
+   "labels": [
+    {
+     "dot": [
+      430,
+      850
+     ],
+     "x": 235,
+     "text": [
+      "Horarios",
+      "precios",
+      "citas"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      690,
+      730
+     ],
+     "x": 895,
+     "text": [
+      "Responde",
+      "al momento",
+      "24 h"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Un asistente contesta lo de siempre y te pasa",
+    "a una persona solo lo que lo necesita."
+   ],
+   "body_y": 1190
+  },
+  {
+   "type": "plano",
+   "dur": 4.2,
+   "num": "03",
+   "photo": "mano-cubo-grafica-crecimiento",
+   "fx": 0.5,
+   "fy": 0.5,
+   "zoom": 1.1,
+   "tag": "Dirección",
+   "lines": [
+    "El *informe*",
+    "del mes"
+   ],
+   "cy": 790,
+   "r": 260,
+   "left_tag": "antes · a mano",
+   "right_tag": "con IA",
+   "labels": [
+    {
+     "dot": [
+      430,
+      850
+     ],
+     "x": 235,
+     "text": [
+      "Datos",
+      "en 3 hojas",
+      "distintas"
+     ],
+     "side": "left"
+    },
+    {
+     "dot": [
+      690,
+      730
+     ],
+     "x": 895,
+     "text": [
+      "Llega",
+      "solo cada",
+      "lunes"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Los datos se juntan solos y el informe",
+    "te llega listo, sin copiar y pegar."
+   ],
+   "body_y": 1190
+  },
+  {
+   "type": "spec",
+   "dur": 3.4,
+   "tag": "Tu turno",
+   "lines": [
+    "¿Cuál te quita",
+    "*más horas*?"
+   ],
+   "items": [
+    "*01* Facturas de proveedores",
+    "*02* Preguntas de siempre",
+    "*03* El informe del mes"
+   ],
+   "body": [
+    "Cuéntanoslo y te decimos cómo",
+    "se automatiza en tu empresa."
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 3.6,
+   "cta": "¿Empezamos 2027 con menos tareas a mano?\nTe preparamos una propuesta a medida.",
+   "clip": "cierre-reel.mp4"
+  }
+ ],
+ "track": "motivating-mornings",
+ "track_start": 5
+}

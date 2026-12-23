@@ -1,0 +1,218 @@
+{
+ "familia": true,
+ "music": "chill",
+ "seed": 12,
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 3.0,
+   "tag": "Para hoteles: RR. HH. y gobernanta",
+   "lines": [
+    "Temporada nueva,",
+    "equipo nuevo.",
+    "¿Quién *lo forma*?"
+   ],
+   "shot": "seguridad-en-pisos/01-portada.jpg",
+   "crop": [
+    240,
+    130,
+    2640,
+    1680
+   ],
+   "phone": "seguridad-en-pisos/movil-01-portada.jpg",
+   "body": [
+    "Así es una formación de acogida para",
+    "camareras de pisos que hemos hecho."
+   ]
+  },
+  {
+   "type": "screen",
+   "dur": 3.4,
+   "num": "01",
+   "tag": "Explorar",
+   "lines": [
+    "Los riesgos de",
+    "*su habitación*"
+   ],
+   "shot": "seguridad-en-pisos/02-explora-la-habitacion.jpg",
+   "crop": [
+    240,
+    130,
+    2640,
+    1680
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      1208,
+      952
+     ],
+     "text": [
+      "5 puntos",
+      "que tocar uno a uno"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      2220,
+      700
+     ],
+     "text": [
+      "Qué hay detrás",
+      "y cómo evitarlo"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Lo que se va a encontrar en su turno,",
+    "antes de su primer turno."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "dur": 3.4,
+   "num": "02",
+   "tag": "Decidir",
+   "lines": [
+    "Como en",
+    "*su día a día*"
+   ],
+   "shot": "seguridad-en-pisos/03-caso-ana.jpg",
+   "crop": [
+    240,
+    130,
+    2640,
+    1680
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      1320,
+      640
+     ],
+     "text": [
+      "Ana, con prisa",
+      "nueve habitaciones más"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      880,
+      1160
+     ],
+     "text": [
+      "Tres opciones",
+      "y por qué sí o no"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Una situación real del puesto",
+    "y qué hacer en ella."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "screen",
+   "dur": 3.4,
+   "num": "03",
+   "tag": "Practicar",
+   "lines": [
+    "¿Seguro",
+    "o *peligro*?"
+   ],
+   "shot": "seguridad-en-pisos/05-seguro-o-peligro.jpg",
+   "crop": [
+    240,
+    130,
+    2640,
+    1680
+   ],
+   "y": 330,
+   "labels": [
+    {
+     "at": [
+      1068,
+      664
+     ],
+     "text": [
+      "Una situación",
+      "que se ve a diario"
+     ],
+     "side": "left"
+    },
+    {
+     "at": [
+      1068,
+      1048
+     ],
+     "text": [
+      "Un toque",
+      "y sabe si acertó"
+     ],
+     "side": "right"
+    }
+   ],
+   "body": [
+    "Lo practica en la pantalla",
+    "antes de hacerlo en la habitación."
+   ],
+   "body_y": 1172
+  },
+  {
+   "type": "phones",
+   "dur": 3.0,
+   "num": "04",
+   "tag": "Donde esté",
+   "lines": [
+    "Desde",
+    "*su móvil*"
+   ],
+   "phones": [
+    "seguridad-en-pisos/movil-01-portada.jpg",
+    "seguridad-en-pisos/movil-02-habitacion.jpg",
+    "seguridad-en-pisos/movil-03-seguro-o-peligro.jpg"
+   ],
+   "body": [
+    "Diez minutos, en español o en inglés,",
+    "sin ordenador y sin sala de formación."
+   ]
+  },
+  {
+   "type": "spec",
+   "dur": 3.4,
+   "tag": "Servicio para hoteles",
+   "lines": [
+    "Tu acogida,",
+    "*a medida*"
+   ],
+   "items": [
+    "*10 minutos*, 10 pantallas",
+    "*Español e inglés*, con narración",
+    "Los riesgos reales del puesto",
+    "Ordenador y *móvil*",
+    "Certificado al terminar",
+    "Con *tus protocolos* y tu imagen"
+   ],
+   "body": [
+    "Lo diseñamos y producimos para tu hotel,",
+    "listo para tu plataforma de formación."
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 3.4,
+   "cta": "¿Abres temporada con equipo nuevo?\nTe preparamos una propuesta a medida.",
+   "clip": "cierre-reel.mp4"
+  }
+ ],
+ "track": "digital-clouds",
+ "track_start": 0
+}
